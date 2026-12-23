@@ -1,118 +1,172 @@
-<div align="center">
+# Muyyi API <img src="https://img.shields.io/badge/intern-15803D?style=flat-square" alt="intern" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Srors%20Muyyi&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20in%20the%20making&descAlignY=58&descSize=18" width="100%" alt="Srors Muyyi, backend developer in the making" />
+Srors Muyyi's developer profile, styled like Swagger docs. **Click any endpoint to see the response.**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=3B9EFF&center=true&vCenter=true&width=600&lines=API+Developer+Intern;Java+%7C+Spring+Boot+%7C+MySQL;Software+Development+Student;Curious+about+Data+Analytics" alt="API Developer Intern, Java, Spring Boot and MySQL, Software Development student" />
+[Portfolio](https://azureohizone.github.io/Portfolio/) · [CV](./CV-lestest_version.pdf) · [LinkedIn](https://www.linkedin.com/in/muyyi-srors-8a8128290/) · [Email](mailto:muyyi22@gmail.com)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=githubpages&logoColor=white)](https://azureohizone.github.io/Portfolio/)
-[![CV](https://img.shields.io/badge/Download%20CV-2563EB?style=for-the-badge&logo=readdotcv&logoColor=white)](./CV-lestest_version.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/muyyi-srors-8a8128290/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muyyi22@gmail.com)
+## about
 
-</div>
+<details>
+<summary><img src="https://img.shields.io/badge/GET-2563EB?style=flat-square" alt="GET" align="center" /> <code>/me</code> &nbsp; API Developer Intern, Phnom Penh</summary>
+<br />
 
-## 👨‍💻 About Me
+```json
+{
+  "name": "Srors Muyyi",
+  "role": "API Developer Intern",
+  "location": "Phnom Penh, Cambodia",
+  "focus": ["REST API design", "SQL queries", "database relationships", "backend architecture"],
+  "languages": { "Khmer": "Native", "English": "B2", "Mandarin": "HSK 2 (200/200)" },
+  "openTo": "connecting and collaborating"
+}
+```
 
-I'm a final-year **Software Development student at Norton University** and an **API Developer Intern** in Phnom Penh. I enjoy building reliable applications, designing REST APIs, and understanding how backend systems work.
+</details>
 
-- 💼 **Working on:** backend engineering with Java, Spring Boot and MySQL
-- 🔭 **Building:** a Task Management REST API and my thesis, Cherish Baby KH Store
-- 🌱 **Learning:** REST API design, database relationships and backend architecture, plus further training at TUX Global Institute
-- 📊 **Also into:** data cleaning, exploratory analysis, visualization and basic predictive modeling
-- 🤝 **Open to:** connecting and collaborating on meaningful projects
-- 🗣️ **Languages:** Khmer (native) · English (B2) · Mandarin (HSK 2, 200/200)
+<details>
+<summary><img src="https://img.shields.io/badge/GET-2563EB?style=flat-square" alt="GET" align="center" /> <code>/education</code> &nbsp; Software Development, Norton University</summary>
+<br />
 
-## 🛠️ Tech Stack
+```json
+{
+  "university": "Norton University",
+  "program": "Software Development",
+  "year": "Final year",
+  "alsoStudyingAt": "TUX Global Institute"
+}
+```
 
-<div align="center">
+</details>
 
-**Backend & Databases**
 
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,mysql,postgres" alt="Java, Spring Boot, Node.js, Express, MySQL, PostgreSQL" />
+## skills
 
-**Languages, Frontend & Mobile**
+<details>
+<summary><img src="https://img.shields.io/badge/GET-2563EB?style=flat-square" alt="GET" align="center" /> <code>/skills/backend</code> &nbsp; Java, Spring Boot, Node.js</summary>
+<br />
 
-<img src="https://skillicons.dev/icons?i=js,python,dart,html,css,react,flutter" alt="JavaScript, Python, Dart, HTML, CSS, React, Flutter" />
+```json
+["Java", "Spring Boot", "REST API", "Node.js", "Express"]
+```
 
-**Tools**
+</details>
 
-<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman,androidstudio" alt="Git, GitHub, IntelliJ IDEA, VS Code, Postman, Android Studio" />
+<details>
+<summary><img src="https://img.shields.io/badge/GET-2563EB?style=flat-square" alt="GET" align="center" /> <code>/skills/database</code> &nbsp; MySQL, PostgreSQL</summary>
+<br />
 
-<img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
+```json
+["MySQL", "PostgreSQL", "SQL Server", "Microsoft Access"]
+```
 
-**Data & More**
+</details>
 
-`Pandas` `NumPy` `Matplotlib` `scikit-learn` `Excel` `Power BI` `Access` `SQL Server` `Java Swing` `XAMPP`
+<details>
+<summary><img src="https://img.shields.io/badge/GET-2563EB?style=flat-square" alt="GET" align="center" /> <code>/skills/frontend</code> &nbsp; React, Flutter</summary>
+<br />
 
-</div>
+```json
+["JavaScript", "HTML", "CSS", "React", "Dart", "Flutter", "Java Swing"]
+```
 
-## 🚀 Featured Projects
+</details>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<details>
+<summary><img src="https://img.shields.io/badge/GET-2563EB?style=flat-square" alt="GET" align="center" /> <code>/skills/data</code> &nbsp; Python and data analytics</summary>
+<br />
 
-### ⚙️ Task Management API
-REST endpoints for managing tasks, with a focus on CRUD, request validation, exception handling and maintainable code.
+```json
+["Python", "Pandas", "NumPy", "Matplotlib", "scikit-learn", "Excel", "Power BI"]
+```
+
+</details>
+
+<details>
+<summary><img src="https://img.shields.io/badge/GET-2563EB?style=flat-square" alt="GET" align="center" /> <code>/skills/tools</code> &nbsp; Git, Postman, Swagger, IntelliJ</summary>
+<br />
+
+```json
+["Git", "GitHub", "Postman", "Swagger", "IntelliJ IDEA", "VS Code", "Android Studio", "XAMPP"]
+```
+
+</details>
+
+
+## projects
+
+<details>
+<summary><img src="https://img.shields.io/badge/GET-2563EB?style=flat-square" alt="GET" align="center" /> <code>/projects/task-api</code> &nbsp; Task Management REST API</summary>
+<br />
+
+A backend project for managing tasks through REST endpoints, with CRUD operations, request validation, exception handling and MySQL integration.
 
 `Java` `Spring Boot` `MySQL`
 
-[**View repository →**](https://github.com/azureohizone/taskManagement)
+[View repository →](https://github.com/azureohizone/taskManagement)
 
-</td>
-<td width="50%" valign="top">
+</details>
 
-### 👶 Cherish Baby KH Store
-Final-year thesis, built by a team of four: a baby products store with AI-driven sentiment analysis of customer reviews. I work on features, testing, the database and documentation.
+<details>
+<summary><img src="https://img.shields.io/badge/GET-2563EB?style=flat-square" alt="GET" align="center" /> <code>/projects/cherish-baby</code> &nbsp; Thesis e-commerce platform</summary>
+<br />
+
+A baby products store with AI-driven sentiment analysis of customer reviews, built by a team of four. I contribute to features, testing, database work and documentation.
 
 `React` `Node.js` `Express` `MySQL`
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+</details>
 
-### 🎬 TMDB Movie Analysis
-End-to-end analysis of the TMDB 5000 dataset, comparing Linear Regression and Random Forest for box office revenue prediction.
+<details>
+<summary><img src="https://img.shields.io/badge/GET-2563EB?style=flat-square" alt="GET" align="center" /> <code>/projects/tmdb</code> &nbsp; Movie data analysis</summary>
+<br />
 
-`Python` `Pandas` `scikit-learn` `Seaborn`
+Cleaning, exploration and visualization of the TMDB 5000 dataset, comparing Linear Regression and Random Forest for box office revenue prediction.
 
-</td>
-<td width="50%" valign="top">
+`Python` `Pandas` `scikit-learn` `Matplotlib` `Seaborn`
 
-### 🏪 Supermarket System
+</details>
+
+<details>
+<summary><img src="https://img.shields.io/badge/GET-2563EB?style=flat-square" alt="GET" align="center" /> <code>/projects/supermarket</code> &nbsp; Java Swing POS system</summary>
+<br />
+
 Desktop point-of-sale app with manager and cashier roles, six normalized tables and separate UI and data access layers.
 
 `Java` `Swing` `MySQL` `JDBC`
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+</details>
 
-### 🛒 Mini Mart POS
-Multi-page retail web app with a cart, inventory CRUD, supplier stock intake and daily sales reports.
+<details>
+<summary><img src="https://img.shields.io/badge/GET-2563EB?style=flat-square" alt="GET" align="center" /> <code>/projects/mini-mart</code> &nbsp; Retail POS web app</summary>
+<br />
+
+Shopping cart, inventory CRUD, supplier stock intake and daily sales reports.
 
 `HTML` `CSS` `JavaScript`
 
-</td>
-<td width="50%" valign="top">
+</details>
 
-### 📱 Pinterest Clone
-Mobile interface recreation with feed, search, notifications, messaging, profile and persistent tab state.
+<details>
+<summary><img src="https://img.shields.io/badge/GET-2563EB?style=flat-square" alt="GET" align="center" /> <code>/projects/pinterest-clone</code> &nbsp; Mobile app clone</summary>
+<br />
+
+Feed, search, notifications, messaging and profile screens with persistent tab state.
 
 `Flutter` `Dart`
 
-</td>
-</tr>
-</table>
+</details>
 
-<div align="center">
 
-### 📬 Let's build something together
+## contact
 
-I'm always happy to learn from experienced engineers and exchange ideas with fellow developers.
+<details>
+<summary><img src="https://img.shields.io/badge/POST-15803D?style=flat-square" alt="POST" align="center" /> <code>/hello</code> &nbsp; Say hello</summary>
+<br />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="" />
+Send your request to **muyyi22@gmail.com** or connect on [LinkedIn](https://www.linkedin.com/in/muyyi-srors-8a8128290/).
 
-</div>
+```json
+{ "status": "200 OK", "message": "Always happy to connect with fellow developers." }
+```
+
+</details>
