@@ -38,6 +38,8 @@ I'm a final-year **Software Development student at Norton University** and an **
 
 <img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman,androidstudio" alt="Git, GitHub, IntelliJ IDEA, VS Code, Postman, Android Studio" />
 
+<img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
+
 **Data & More**
 
 `Pandas` `NumPy` `Matplotlib` `scikit-learn` `Excel` `Power BI` `Access` `SQL Server` `Java Swing` `XAMPP`
